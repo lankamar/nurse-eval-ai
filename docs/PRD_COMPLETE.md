@@ -91,7 +91,7 @@ Criterios de Aceptación:
 
 **US-006: Dashboard Admin Supervisora**
 ```
-Como: Supervisora Sandra Guzmán
+Como: Supervisora responsable de supervisión
 Quiero: Ver estadísticas de evaluaciones
 Para: Supervisar proceso + reportes
 

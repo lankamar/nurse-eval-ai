@@ -56,8 +56,8 @@
 |-----|--------|-----------------|----------|
 | **Project Manager / CEO / Dev** | Marcelo Omar Lancry Kamycki | Liderazgo técnico + desarrollo | @lankamar |
 | **Jefe Sala 4** | Marcelo Omar Lancry Kamycki | Evaluador principal | - |
-| **Jefe Sala 4 (Evaluador)** | Aguilar Walter | Validación de rúbrica | - |
-| **Supervisora** | Guzmán Sandra | Supervisión + acceso admin | - |
+| **Jefe Sala 4 (Evaluador)** | segundo jefe de sala | Validación de rúbrica | - |
+| **Supervisora** | responsable de supervisión | Supervisión + acceso admin | - |
 | **Dirección Enfermería** | Hospital de Clínicas | Sponsor institucional | - |
 | **Usuario Final** | Personal de enfermería | Participantes en evaluaciones | - |
 
@@ -67,7 +67,7 @@
 
 ### Matriz RACI
 
-| Tarea | Marcelo (CEO) | Aguilar | Guzmán | Dirección |
+| Tarea | Marcelo (CEO) | Jefe 2 | Supervisión | Dirección |
 |------|--------------|--------|--------|----------|
 | Desarrollar código | **R/A** | C | C | I |
 | Validar rúbrica | C | **R/A** | **R/A** | C |
@@ -146,7 +146,7 @@
 
 ## 9. Dependencias
 
-- **Autenticación**: Validación de Guzmán sobre flujo de evaluación
+- **Autenticación**: Validación de Supervisión sobre flujo de evaluación
 - **Infraestructura**: Google Cloud Account activo (hospital)
 - **Datos**: Plantilla rúbrica oficial + indicadores por nivel
 - **Legal**: Análisis de 14 normativas completado ✅
@@ -259,7 +259,7 @@
 | Rol | Nombre | Fecha | Firma |
 |-----|--------|-------|-------|
 | Project Manager | Marcelo Omar Lancry Kamycki | 12/12/2025 | ✅ |
-| Supervisor | Guzmán Sandra | - | ⏳ |
+| Supervisor | responsable de supervisión | - | ⏳ |
 | Dirección | Hospital de Clínicas | - | ⏳ |
 
 ---
